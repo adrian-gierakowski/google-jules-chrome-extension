@@ -32,9 +32,16 @@
     "copy-memories": {
       "suggested_key": {
         "default": "Ctrl+M",
-        "mac": "Ctrl+M"
+        "mac": "Command+M"
       },
       "description": "Copy agent memories"
+    },
+    "memories-delete": {
+      "suggested_key": {
+        "default": "Alt+M",
+        "mac": "Alt+M"
+      },
+      "description": "Paste agent memories from clipboard"
     },
     "paste-memories": {
       "suggested_key": {
