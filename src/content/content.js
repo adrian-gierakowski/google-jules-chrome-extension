@@ -12,7 +12,7 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
       
       if (memoryElements.length > 0) {
         const memories = Array.from(memoryElements).map(el => el.innerText.trim());
-        const formattedContent = memories.join('\n\n---\n\n');
+        const formattedContent = memories.join('\n---\n');
         copyToClipboard(formattedContent, `${memories.length} Memories`);
       } else {
         console.log("No selection or memories found.");
