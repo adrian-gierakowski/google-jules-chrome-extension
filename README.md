@@ -11,6 +11,14 @@ This Chrome extension enhances the user experience of [jules.google.com](https:/
 5. Select the root directory of this repository (where `manifest.json` is located).
 6. The extension should now be visible in your list of extensions.
 
+## Configuration (Private Repositories)
+
+If you are using this extension with **private GitHub repositories**, you must provide a GitHub Personal Access Token (PAT).
+
+1.  Right-click the extension icon in Chrome and select **Options**.
+2.  Enter your GitHub PAT (classic token with `repo` scope is sufficient).
+3.  Click **Save**.
+
 ## Features
 
 - **Smart Copy (Ctrl+M / Command+M):**

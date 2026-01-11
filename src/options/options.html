@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Google Jules Extension Settings</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; min-width: 300px; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    input[type="password"] { width: 100%; padding: 8px; margin-bottom: 10px; box-sizing: border-box; }
+    button { padding: 8px 16px; background-color: #4285f4; color: white; border: none; cursor: pointer; border-radius: 4px; }
+    button:hover { background-color: #357ae8; }
+    #status { margin-top: 10px; color: green; font-size: 0.9em; }
+    .note { font-size: 0.8em; color: #666; margin-bottom: 15px; }
+  </style>
+</head>
+<body>
+  <h2>Settings</h2>
+  <label for="githubToken">GitHub Personal Access Token:</label>
+  <div class="note">Required for private repositories. Grants read-only access to repo metadata.</div>
+  <input type="password" id="githubToken" placeholder="ghp_...">
+  <button id="save">Save</button>
+  <div id="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>

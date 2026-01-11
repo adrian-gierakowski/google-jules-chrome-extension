@@ -99,7 +99,17 @@ function getRepoInfoFromUrl() {
 
 async function getGitHubRepoId(owner, repo) {
   try {
-    const response = await fetch(`https://api.github.com/repos/${owner}/${repo}`);
+    const { githubToken } = await chrome.storage.sync.get({ githubToken: '' });
+    
+    const headers = {};
+    if (githubToken) {
+      headers['Authorization'] = `token ${githubToken}`;
+    }
+
+    const response = await fetch(`https://api.github.com/repos/${owner}/${repo}`, {
+      headers: headers
+    });
+
     if (!response.ok) {
       throw new Error(`GitHub API error: ${response.status}`);
     }
