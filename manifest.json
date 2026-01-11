@@ -29,6 +29,13 @@
         "mac": "Command+M"
       },
       "description": "Copy agent memories"
+    },
+    "paste-memories": {
+      "suggested_key": {
+        "default": "Ctrl+Alt+M",
+        "mac": "Command+Alt+M"
+      },
+      "description": "Paste agent memories from clipboard"
     }
   }
 }

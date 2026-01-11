@@ -17,6 +17,12 @@ This Chrome extension enhances the user experience of [jules.google.com](https:/
   - Copies selected text to the clipboard.
   - If no text is selected, it detects if you are on a Jules memory page and copies all memories, separated by `---`.
 
+- **Smart Paste (Alt+M):**
+  - Reads memories from your clipboard (separated by `---`).
+  - Automatically fetches the correct Repository ID from GitHub.
+  - Adds each memory to the current Jules repository.
+  - Reloads the page upon completion.
+
 ## Roadmap
 
 - [x] Keyboard shortcut to copy all agent memories from a given repository into the clipboard.
