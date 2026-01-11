@@ -2,6 +2,15 @@
 
 This Chrome extension enhances the user experience of [jules.google.com](https://jules.google.com).
 
+## Development Setup
+
+1. Open Google Chrome.
+2. Navigate to `chrome://extensions/`.
+3. Enable "Developer mode" by toggling the switch in the top right corner.
+4. Click the "Load unpacked" button in the top left corner.
+5. Select the root directory of this repository (where `manifest.json` is located).
+6. The extension should now be visible in your list of extensions.
+
 ## Features
 
 (No features implemented yet)
