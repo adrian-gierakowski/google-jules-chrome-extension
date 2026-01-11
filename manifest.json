@@ -21,5 +21,14 @@
   ],
   "background": {
     "service_worker": "src/background/background.js"
+  },
+  "commands": {
+    "copy-memories": {
+      "suggested_key": {
+        "default": "Ctrl+M",
+        "mac": "Command+M"
+      },
+      "description": "Copy agent memories"
+    }
   }
 }
