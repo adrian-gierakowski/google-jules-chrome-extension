@@ -4,7 +4,9 @@
   "version": "0.1.0",
   "description": "Enhance user experience of jules.google.com",
   "permissions": [
-    "storage"
+    "storage",
+    "clipboardRead",
+    "clipboardWrite"
   ],
   "host_permissions": [
     "https://jules.google.com/*"
@@ -26,14 +28,14 @@
     "copy-memories": {
       "suggested_key": {
         "default": "Ctrl+M",
-        "mac": "Command+M"
+        "mac": "Ctrl+M"
       },
       "description": "Copy agent memories"
     },
     "paste-memories": {
       "suggested_key": {
-        "default": "Ctrl+Alt+M",
-        "mac": "Command+Alt+M"
+        "default": "Ctrl+B",
+        "mac": "Command+B"
       },
       "description": "Paste agent memories from clipboard"
     }
