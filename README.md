@@ -35,8 +35,3 @@ If you are using this extension with **private GitHub repositories**, you must p
   - **WARNING:** Deletes ALL memories in the current repository.
   - Asks for confirmation before starting.
   - Automates the UI to delete memories one by one (a bit slow but does the job).
-
-## Roadmap
-
-- [x] Keyboard shortcut to copy all agent memories from a given repository into the clipboard.
-
